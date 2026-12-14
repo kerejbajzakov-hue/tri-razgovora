@@ -1,7 +1,7 @@
 // После первого открытия продукт работает без интернета.
 // Сначала пробуем сеть (3 секунды), иначе берём сохранённую копию.
-const CACHE = 'three-talks-v1';
-const FILES = ['./', 'index.html', 'style.css', 'icon.svg', 'js/app.js', 'js/logic.js', 'js/texts.js'];
+const CACHE = 'three-talks-v2';
+const FILES = ['./', 'index.html', 'style.css', 'icon.svg', 'js/app.js', 'js/logic.js', 'js/texts.js', 'js/pictures.js'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(FILES)).then(() => self.skipWaiting()));
