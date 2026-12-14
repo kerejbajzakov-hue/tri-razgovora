@@ -1,0 +1,9 @@
+<resources>
+    <color name="sky">#0A5C70</color>
+    <color name="sky_far">#1C7D90</color>
+    <style name="App" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/sky</item>
+        <item name="android:colorAccent">@color/sky</item>
+        <item name="android:windowBackground">@android:color/white</item>
+    </style>
+</resources>
